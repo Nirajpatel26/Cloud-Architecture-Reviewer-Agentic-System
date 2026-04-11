@@ -1,0 +1,9 @@
+crewai
+crewai-tools
+ddgs
+chromadb
+sentence-transformers
+huggingface_hub
+litellm
+llama-cpp-python
+pydantic
